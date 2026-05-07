@@ -57,4 +57,41 @@
 </head>
 <body>
 
-    <h1>SONIC SPEED SIMULATOR</
+    <h1>SONIC SPEED SIMULATOR</<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonic Speed Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="title">SONIC SPEED SIMULATOR</div>
+
+    <div id="stats">
+        <div id="rings">Rings: 0</div>
+        <div id="rsr">Red Star Rings: 0</div>
+        <div id="speed">Speed: 5</div>
+    </div>
+
+    <div id="event">
+        <h2>GREEN HILL EVENT</h2>
+        <p>Task 1: Get 10 Red Star Rings → Shadow</p>
+        <p>Task 2: Get 30 Rings → Gold Sonic</p>
+        <p>Task 3: Get 50 Rings → Hyper Sonic</p>
+        <p>Final Event Reward → Super Sonic 2</p>
+        <p>Quest Reward → Sonic, Tails & Knuckles</p>
+    </div>
+
+    <canvas id="game" width="900" height="500"></canvas>
+
+    <div id="controls">
+        <button ontouchstart="up=true" ontouchend="up=false">⬆️</button><br>
+        <button ontouchstart="left=true" ontouchend="left=false">⬅️</button>
+        <button ontouchstart="down=true" ontouchend="down=false">⬇️</button>
+        <button ontouchstart="right=true" ontouchend="right=false">➡️</button>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
