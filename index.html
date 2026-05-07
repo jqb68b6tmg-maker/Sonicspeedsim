@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sonic Speed Simulator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="topbar">
+  <h1>SONIC SPEED SIMULATOR</h1>
+  <div id="stats">
+    <span id="rings">Rings: 0</span>
+    <span id="redstars">Red Star Rings: 0</span>
+    <span id="character">Character: Sonic</span>
+  </div>
+</div>
+
+<div id="eventBox">
+  <h2>NEW EVENT: SUPER SONIC 2</h2>
+  <p>Complete all 4 challenges to unlock Super Sonic 2!</p>
+  <ul>
+    <li>Challenge 1: Collect 50 Rings</li>
+    <li>Challenge 2: Reach Speed 15</li>
+    <li>Challenge 3: Unlock Hypersonic</li>
+    <li>Challenge 4: Collect 10 Red Star Rings</li>
+  </ul>
+</div>
+
+<div id="shop">
+  <h2>Character Shop</h2>
+  <button onclick="buyCharacter('Tails',100)">Buy Tails - 100 Rings</button>
+  <button onclick="buyCharacter('Knuckles',250)">Buy Knuckles - 250 Rings</button>
+  <button onclick="buyCharacter('Shadow',500)">Buy Shadow - 500 Rings</button>
+</div>
+
+<canvas id="game" width="900" height="500"></canvas>
+
+<div id="mobileControls">
+  <button ontouchstart="moveUp=true" ontouchend="moveUp=false">↑</button><br>
+  <button ontouchstart="moveLeft=true" ontouchend="moveLeft=false">←</button>
+  <button ontouchstart="moveDown=true" ontouchend="moveDown=false">↓</button>
+  <button ontouchstart="moveRight=true" ontouchend="moveRight=false">→</button>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonic Speed Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>SONIC SPEED SIMULATOR</
